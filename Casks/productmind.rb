@@ -2,25 +2,25 @@
 cask "productmind" do
   binary "codeflow", target: "pm"
 
-  version "0.0.1-1270"
+  version "0.0.1-1384"
 
   on_macos do
     on_arm do
-      sha256 "56b36962d8c199235f668c6af88cc77f6aeea9abe649b5eb51fd97af84d306f4"
+      sha256 "c56e032d315d9ae88d4988f9fe492acc029b09fb8ddfa67df9ca5a90e7653528"
       url "https://pkg.productmind.ai/stable/v#{version}/codeflow_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "20dff538616313635a21ed85c53f9b5e9d388b6097507bf5b59aed9a5e43e0f1"
+      sha256 "f76e02887ccc69ce6c7a495685cd3360ee1f938d9891f860c0ed75f2d8bdaeea"
       url "https://pkg.productmind.ai/stable/v#{version}/codeflow_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "66fa931b82e742165ec92cc245a3d92c734e7cfbed2e7dfa1ecf3397d3c92b9b"
+      sha256 "00456ba9668c88c0a1655575c4e6ea608e28a817b8730957b1fb0d48531a7b6a"
       url "https://pkg.productmind.ai/stable/v#{version}/codeflow_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f1c45825057e8c6a917a9a763c843baf2fcab23f1cb3a0abf32fb74799c38c7e"
+      sha256 "084f4f8ea1329a69e5f8434f538bd1634dce94814e8fa7efd4b885501326d9f7"
       url "https://pkg.productmind.ai/stable/v#{version}/codeflow_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -54,7 +54,7 @@ cask "productmind" do
     Docker is required and is not installed by this cask.
 
     Public builds ship without a bundled TLS certificate for local previews.
-    Set CODEFLOW_PREVIEW_TLS_CERT and CODEFLOW_PREVIEW_TLS_KEY to serve local
+    Set PM_PREVIEW_TLS_CERT and PM_PREVIEW_TLS_KEY to serve local
     previews over HTTPS; otherwise they are served over plain HTTP.
   EOS
 end
