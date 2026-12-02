@@ -2,25 +2,25 @@
 cask "productmind@beta" do
   binary "codeflow", target: "pm"
 
-  version "0.1.0-alpha.1317"
+  version "0.1.0-alpha.1324"
 
   on_macos do
     on_arm do
-      sha256 "fa7b505325f307b663c0aa863461f2fe29a1f469a1bfd14ef170af46e161c1d4"
+      sha256 "3d99425b1db019293ffaaf536e964035221937b7e7639ab3fc94bc253f5b8f48"
       url "https://pkg.productmind.ai/beta/v#{version}/codeflow_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "6bb4b5df4e59975116ecb92edad2fe01aac3cc3ec6d28c85efbe605ef4244c60"
+      sha256 "5f5a3d92c118f9e954b46ef7c066e2b6a765131934034bfc88cdde3ed56eb566"
       url "https://pkg.productmind.ai/beta/v#{version}/codeflow_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "38b40a25f8d90e1870d981bbb5f1c8224204175ab104051ea64612dd2136ab5a"
+      sha256 "3290c63ea1692f97a2a5d8b4e1326c58c8dc04c65923fd2907049f7f0361b0a1"
       url "https://pkg.productmind.ai/beta/v#{version}/codeflow_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "9f74c04dcc0ef6d75a30583d4b81d3127a86f67295a9834cff80f42eef8ed185"
+      sha256 "0eced9d192053fdc5406b1286277b9f4792d26efe25f6f82a0394c1dfb21a068"
       url "https://pkg.productmind.ai/beta/v#{version}/codeflow_#{version}_linux_amd64.tar.gz"
     end
   end
