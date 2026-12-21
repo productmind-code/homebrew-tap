@@ -2,25 +2,25 @@
 cask "productmind" do
   binary "codeflow", target: "pm"
 
-  version "0.0.1-1424"
+  version "0.0.1-1534"
 
   on_macos do
     on_arm do
-      sha256 "d6ea183982bc27122b1f6e236c3c202a16a7a43f425f92859301ea242d248e3c"
+      sha256 "dcffe430716021651fd861b7ba21d1c7b6632ece85735c1a83ad991a3cfc02d1"
       url "https://pkg.productmind.ai/stable/v#{version}/codeflow_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "565063b6255c915af115e1da93651faba9c394d38a7e5181e969a6be7f238708"
+      sha256 "7830cf47728871c420789185fb32d98a08befc5b03571693c5f009d0ecd7c49e"
       url "https://pkg.productmind.ai/stable/v#{version}/codeflow_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "371df914e6b86a2fc1cdae7a57bdc0e77a4b6c1b8234cc4ff5e30a8a6521fcdc"
+      sha256 "19cd59c1e0eac29d3bf177675d4e733496830ed76254216fe08c734d99a7fd08"
       url "https://pkg.productmind.ai/stable/v#{version}/codeflow_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0fc3ffb8cb6805061a2d36c6060184630652e9917dc504d21b1587e02ebee4c5"
+      sha256 "04212c17034c45afc59033ae9b848400955422ae82c51d6b3c4ebe00c329f8fa"
       url "https://pkg.productmind.ai/stable/v#{version}/codeflow_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -36,14 +36,6 @@ cask "productmind" do
   binary "codeflow"
   binary "cf-shell"
   binary "cf-attach"
-
-  postflight_steps do
-    on_macos do
-      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/codeflow"], must_succeed: false
-      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/cf-shell"], must_succeed: false
-      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/cf-attach"], must_succeed: false
-    end
-  end
 
   zap :not_required
 
