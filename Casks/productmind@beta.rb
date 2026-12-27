@@ -2,25 +2,25 @@
 cask "productmind@beta" do
   binary "codeflow", target: "pm"
 
-  version "0.1.0-alpha.1466"
+  version "0.1.0-alpha.1494"
 
   on_macos do
     on_arm do
-      sha256 "828242c573c34713b9f85cb3df8d95119d7b956797e4bb079793fd72c96d9747"
+      sha256 "8797bb943759cc3db6af000258b36565a0a20f826bb105db8ee346a5f19b145e"
       url "https://pkg.productmind.ai/beta/v#{version}/codeflow_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c92d0f39c347f8b323d02b7091b726b8b1dd0de3c295fcffca18a7dbf37edf8b"
+      sha256 "82eb7cc566b6955f4b43b41b181ec6b9af4aa4c019978138676fd0b1bf75953a"
       url "https://pkg.productmind.ai/beta/v#{version}/codeflow_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f0190113a9b86a21ae90c794757f5135487f1d48011a0e7955787cb89dc29554"
+      sha256 "62e995a73e6ca729552bfca2b5891f599c42c8f33fe23341024fa5a5de8a02f1"
       url "https://pkg.productmind.ai/beta/v#{version}/codeflow_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0b8cc561ef407f426d021e377208f84a8690fbda5cc2e319a1e1e72cdb091906"
+      sha256 "58dd629439f84053209fc096f8ad4836c25288e1943c57667695a3254e68f92f"
       url "https://pkg.productmind.ai/beta/v#{version}/codeflow_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -39,7 +39,7 @@ cask "productmind@beta" do
 
   zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     Run `pm init` for first-run setup, then `pm doctor` to verify your
     environment. (`codeflow` still works for now, but is deprecated.)
 
